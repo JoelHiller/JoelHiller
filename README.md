@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./Optiolabs-logo.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./optiolabs-logo.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./optiolabs-logo-daylight.svg" />
   <img alt="Optiolabs Logo" src="./Optiolabs-logo.svg" width="320" />
 </picture>
